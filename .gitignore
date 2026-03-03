@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+
+# Data artifacts (large / local-only)
+data/*.csv
+data/*.sqlite
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+venv/
+.venv/
+
